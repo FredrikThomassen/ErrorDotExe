@@ -1,0 +1,3 @@
+This is a tiny experimental mock-up for a fake OS interface built in Python with pygame and pygame_gui. The concept is that you’re E.D.E.X., an intelligent corporate system that monitors resources, handles threats, and takes commands through a terminal window. It’s basically me playing around with UI windows, resource bars, and random event generation to see what works.
+
+This is not a game. It’s not even a prototype. It’s a test bed for figuring out a style somewhere between old Windows 98 vibes and weird corporate sci-fi interfaces. I don’t plan to keep working on this version, but the code is here in case I revisit the idea in another project. Requires Python 3.9+, pygame, and pygame_gui. Run main.py to poke around.
